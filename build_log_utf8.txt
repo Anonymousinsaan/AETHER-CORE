@@ -1,0 +1,72 @@
+﻿
+> tauri-appaether-core@0.1.0 build
+> tsc && vite build
+
+src/components/figma/BentoDashboard.tsx(1,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/BentoDashboard.tsx(3,10): error TS6133: 'LineChart' is declared but its value is never read.
+src/components/figma/BentoDashboard.tsx(3,21): error TS6133: 'Line' is declared but its value is never read.
+src/components/figma/BentoDashboard.tsx(9,55): error TS6133: 'i' is declared but its value is never read.
+src/components/figma/DataStudio.tsx(2,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/DataStudio.tsx(3,20): error TS6133: 'Plus' is declared but its value is never read.
+src/components/figma/DataStudio.tsx(3,32): error TS6133: 'Trash2' is declared but its value is never read.
+src/components/figma/DataStudio.tsx(3,51): error TS6133: 'Filter' is declared but its value is never read.
+src/components/figma/DataStudio.tsx(4,25): error TS2307: Cannot find module 'react-window' or its corresponding type declarations.
+src/components/figma/IDERoom.tsx(2,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/IDERoom.tsx(29,73): error TS2339: Property 'path' does not exist on type 'ModuleConfig'.
+src/components/figma/KeyboardShortcutsModal.tsx(2,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/KeyboardShortcutsModal.tsx(2,18): error TS2305: Module '"motion"' has no exported member 'AnimatePresence'.
+src/components/figma/PulseFeed.tsx(1,20): error TS6133: 'useEffect' is declared but its value is never read.
+src/components/figma/PulseFeed.tsx(2,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/PulseFeed.tsx(2,18): error TS2305: Module '"motion"' has no exported member 'AnimatePresence'.
+src/components/figma/PulseFeed.tsx(16,20): error TS6133: 'setMessages' is declared but its value is never read.
+src/components/figma/PulseFeed.tsx(125,38): error TS6133: 'msg' is declared but its value is never read.
+src/components/figma/ShellLayout.tsx(2,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/ShellLayout.tsx(2,18): error TS2305: Module '"motion"' has no exported member 'AnimatePresence'.
+src/components/figma/SovereignSidebar.tsx(2,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/SovereignVault.tsx(2,10): error TS2305: Module '"motion"' has no exported member 'motion'.
+src/components/figma/ui/accordion.tsx(4,37): error TS2307: Cannot find module '@radix-ui/react-accordion' or its corresponding type declarations.
+src/components/figma/ui/alert-dialog.tsx(4,39): error TS2307: Cannot find module '@radix-ui/react-alert-dialog' or its corresponding type declarations.
+src/components/figma/ui/aspect-ratio.tsx(3,39): error TS2307: Cannot find module '@radix-ui/react-aspect-ratio' or its corresponding type declarations.
+src/components/figma/ui/calendar.tsx(5,27): error TS2307: Cannot find module 'react-day-picker' or its corresponding type declarations.
+src/components/figma/ui/calendar.tsx(63,22): error TS7031: Binding element 'className' implicitly has an 'any' type.
+src/components/figma/ui/calendar.tsx(66,23): error TS7031: Binding element 'className' implicitly has an 'any' type.
+src/components/figma/ui/carousel.tsx(6,8): error TS2307: Cannot find module 'embla-carousel-react' or its corresponding type declarations.
+src/components/figma/ui/chart.tsx(109,3): error TS2339: Property 'payload' does not exist on type 'Omit<Props<ValueType, NameType>, PropertiesReadFromContext> & { active?: boolean | undefined; allowEscapeViewBox?: AllowInDimension | undefined; ... 24 more ...; wrapperStyle?: CSSProperties | undefined; } & ClassAttributes<...> & HTMLAttributes<...> & { ...; }'.
+src/components/figma/ui/chart.tsx(114,3): error TS2339: Property 'label' does not exist on type 'Omit<Props<ValueType, NameType>, PropertiesReadFromContext> & { active?: boolean | undefined; allowEscapeViewBox?: AllowInDimension | undefined; ... 24 more ...; wrapperStyle?: CSSProperties | undefined; } & ClassAttributes<...> & HTMLAttributes<...> & { ...; }'.
+src/components/figma/ui/chart.tsx(182,23): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/figma/ui/chart.tsx(182,29): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/components/figma/ui/chart.tsx(260,39): error TS2344: Type '"verticalAlign" | "payload"' does not satisfy the constraint '"string" | "suppressHydrationWarning" | "className" | "color" | "height" | "id" | "lang" | "max" | "media" | "method" | "min" | "name" | "nonce" | "part" | "slot" | "style" | "target" | ... 432 more ... | "portal"'.
+  Type '"payload"' is not assignable to type '"string" | "suppressHydrationWarning" | "className" | "color" | "height" | "id" | "lang" | "max" | "media" | "method" | "min" | "name" | "nonce" | "part" | "slot" | "style" | "target" | ... 432 more ... | "portal"'.
+src/components/figma/ui/chart.tsx(266,17): error TS2339: Property 'length' does not exist on type '{}'.
+src/components/figma/ui/chart.tsx(278,16): error TS2339: Property 'map' does not exist on type '{}'.
+src/components/figma/ui/chart.tsx(278,21): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/figma/ui/checkbox.tsx(4,36): error TS2307: Cannot find module '@radix-ui/react-checkbox' or its corresponding type declarations.
+src/components/figma/ui/collapsible.tsx(3,39): error TS2307: Cannot find module '@radix-ui/react-collapsible' or its corresponding type declarations.
+src/components/figma/ui/command.tsx(4,45): error TS2307: Cannot find module 'cmdk' or its corresponding type declarations.
+src/components/figma/ui/context-menu.tsx(4,39): error TS2307: Cannot find module '@radix-ui/react-context-menu' or its corresponding type declarations.
+src/components/figma/ui/drawer.tsx(4,43): error TS2307: Cannot find module 'vaul' or its corresponding type declarations.
+src/components/figma/ui/dropdown-menu.tsx(4,40): error TS2307: Cannot find module '@radix-ui/react-dropdown-menu' or its corresponding type declarations.
+src/components/figma/ui/form.tsx(14,8): error TS2307: Cannot find module 'react-hook-form' or its corresponding type declarations.
+src/components/figma/ui/hover-card.tsx(4,37): error TS2307: Cannot find module '@radix-ui/react-hover-card' or its corresponding type declarations.
+src/components/figma/ui/input-otp.tsx(4,43): error TS2307: Cannot find module 'input-otp' or its corresponding type declarations.
+src/components/figma/ui/input-otp.tsx(47,61): error TS2339: Property 'slots' does not exist on type '{}'.
+src/components/figma/ui/menubar.tsx(4,35): error TS2307: Cannot find module '@radix-ui/react-menubar' or its corresponding type declarations.
+src/components/figma/ui/navigation-menu.tsx(2,42): error TS2307: Cannot find module '@radix-ui/react-navigation-menu' or its corresponding type declarations.
+src/components/figma/ui/radio-group.tsx(4,38): error TS2307: Cannot find module '@radix-ui/react-radio-group' or its corresponding type declarations.
+src/components/figma/ui/resizable.tsx(5,37): error TS2307: Cannot find module 'react-resizable-panels' or its corresponding type declarations.
+src/components/figma/ui/select.tsx(4,34): error TS2307: Cannot find module '@radix-ui/react-select' or its corresponding type declarations.
+src/components/figma/ui/slider.tsx(4,34): error TS2307: Cannot find module '@radix-ui/react-slider' or its corresponding type declarations.
+src/components/figma/ui/sonner.tsx(3,26): error TS2307: Cannot find module 'next-themes' or its corresponding type declarations.
+src/components/figma/ui/sonner.tsx(4,49): error TS2307: Cannot find module 'sonner' or its corresponding type declarations.
+src/components/figma/ui/switch.tsx(4,34): error TS2307: Cannot find module '@radix-ui/react-switch' or its corresponding type declarations.
+src/components/figma/ui/toggle-group.tsx(4,39): error TS2307: Cannot find module '@radix-ui/react-toggle-group' or its corresponding type declarations.
+src/components/figma/ui/toggle.tsx(4,34): error TS2307: Cannot find module '@radix-ui/react-toggle' or its corresponding type declarations.
+src/components/figma/ui/tooltip.tsx(4,35): error TS2307: Cannot find module '@radix-ui/react-tooltip' or its corresponding type declarations.
+src/pages/IDERoom.tsx(15,70): error TS6133: 'remove' is declared but its value is never read.
+src/pages/IDERoom.tsx(28,11): error TS6133: 'activeProject' is declared but its value is never read.
+src/pages/Settings.tsx(2,33): error TS2459: Module '"../lib/VaultContext"' declares 'VaultKeys' locally, but it is not exported.
+src/pages/Settings.tsx(4,5): error TS6133: 'Save' is declared but its value is never read.
+src/pages/Settings.tsx(10,5): error TS6133: 'ExternalLink' is declared but its value is never read.
+src/pages/Settings.tsx(12,5): error TS6133: 'Globe' is declared but its value is never read.
+src/pages/Settings.tsx(15,5): error TS6133: 'Plus' is declared but its value is never read.
+src/pages/TaskTracker.tsx(2,37): error TS6133: 'GripVertical' is declared but its value is never read.

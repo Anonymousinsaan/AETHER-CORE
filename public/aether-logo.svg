@@ -1,0 +1,71 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="90" fill="#0a0a0f"/>
+
+  <!-- Outer hexagon outline -->
+  <polygon points="256,60 420,155 420,357 256,452 92,357 92,155" stroke="url(#outerGradient)" stroke-width="3" fill="none" opacity="0.6"/>
+
+  <!-- Mid hexagon -->
+  <polygon points="256,110 376,178 376,334 256,402 136,334 136,178" stroke="url(#midGradient)" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Inner core hexagon filled -->
+  <polygon points="256,168 316,202 316,270 256,304 196,270 196,202" fill="url(#coreGradient)" opacity="0.15"/>
+  <polygon points="256,168 316,202 316,270 256,304 196,270 196,202" stroke="url(#coreGradient)" stroke-width="2" fill="none"/>
+
+  <!-- Center node dot -->
+  <circle cx="256" cy="236" r="18" fill="url(#centerGradient)" opacity="0.9"/>
+  <circle cx="256" cy="236" r="8" fill="white" opacity="0.95"/>
+
+  <!-- Connecting spokes: from center to mid-hexagon vertices -->
+  <line x1="256" y1="236" x2="376" y2="178" stroke="url(#spokeGradient)" stroke-width="1.5" opacity="0.5"/>
+  <line x1="256" y1="236" x2="376" y2="334" stroke="url(#spokeGradient)" stroke-width="1.5" opacity="0.5"/>
+  <line x1="256" y1="236" x2="256" y2="402" stroke="url(#spokeGradient)" stroke-width="1.5" opacity="0.5"/>
+  <line x1="256" y1="236" x2="136" y2="334" stroke="url(#spokeGradient)" stroke-width="1.5" opacity="0.5"/>
+  <line x1="256" y1="236" x2="136" y2="178" stroke="url(#spokeGradient)" stroke-width="1.5" opacity="0.5"/>
+  <line x1="256" y1="236" x2="256" y2="110" stroke="url(#spokeGradient)" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Node dots at mid-hexagon vertices -->
+  <circle cx="376" cy="178" r="6" fill="#8b5cf6" opacity="0.9"/>
+  <circle cx="376" cy="334" r="6" fill="#06b6d4" opacity="0.9"/>
+  <circle cx="256" cy="402" r="6" fill="#8b5cf6" opacity="0.9"/>
+  <circle cx="136" cy="334" r="6" fill="#06b6d4" opacity="0.9"/>
+  <circle cx="136" cy="178" r="6" fill="#8b5cf6" opacity="0.9"/>
+  <circle cx="256" cy="110" r="6" fill="#06b6d4" opacity="0.9"/>
+
+  <!-- Outer node dots -->
+  <circle cx="420" cy="155" r="4" fill="#8b5cf6" opacity="0.5"/>
+  <circle cx="420" cy="357" r="4" fill="#06b6d4" opacity="0.5"/>
+  <circle cx="256" cy="452" r="4" fill="#8b5cf6" opacity="0.5"/>
+  <circle cx="92" cy="357" r="4" fill="#06b6d4" opacity="0.5"/>
+  <circle cx="92" cy="155" r="4" fill="#8b5cf6" opacity="0.5"/>
+  <circle cx="256" cy="60" r="4" fill="#06b6d4" opacity="0.5"/>
+
+  <!-- Glow circle behind center -->
+  <circle cx="256" cy="236" r="60" fill="url(#glowGradient)" opacity="0.15"/>
+
+  <defs>
+    <linearGradient id="outerGradient" x1="92" y1="155" x2="420" y2="357" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="midGradient" x1="136" y1="178" x2="376" y2="334" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="coreGradient" x1="196" y1="168" x2="316" y2="304" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="centerGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </radialGradient>
+    <radialGradient id="glowGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <linearGradient id="spokeGradient" x1="256" y1="110" x2="256" y2="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+</svg>

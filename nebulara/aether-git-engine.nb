@@ -1,0 +1,45 @@
+// AetherGit OS Service Engine
+// Unified Architecture for GitLab, Supabase, and Coolify
+// CODURRA NEBUXIA V3 - NATIVE LOGIC
+
+IMPORT! "net"
+IMPORT! "os"
+IMPORT! "ai"
+
+SERVICE! "AetherGit"
+    VERSION! "1.0.0-SOVEREIGN"
+    PROTOCOL! "SHADOW-MESH"
+END!
+
+// Discovery & Presence
+FUNC! "BROADCAST_PULSE"
+    PULSE! "AETHER_GIT_NODE_ACTIVE"
+    LOG! "Sovereign node broadcasting presence to Shadow Web..."
+END!
+
+// Unified Data Transport
+FUNC! "MOVE_DATA" WITH target_hash, data_vector
+    TUNNEL! target_hash, data_vector
+    LOG! "Data vector moved via Shadow Tunnel to: " + target_hash
+END!
+
+// Binary-Logic Persistence Bridge
+FUNC! "PERSIST_LOGIC" WITH logic_hash, bit_stream
+    @EXECUTE "NIA_BUFFER_INJECT" WITH logic_hash, bit_stream
+    LOG! "Logic persisted to NIA buffer. Fragment ID: " + logic_hash
+END!
+
+// Resonance Integrity Check
+FUNC! "VERIFY_RESONANCE" WITH logic_hash
+    MATCH! logic_hash WITH SENSITIVITY "0.98"
+    LOG! "Resonance check complete for hash: " + logic_hash
+END!
+
+// Initialization Loop
+FUNC! "BOOTSTRAP"
+    LOG! "AetherGit Bootstrapping sequence initiated..."
+    CALL! "BROADCAST_PULSE"
+    LOG! "Status: OFFLINE SOVEREIGNTY SECURED"
+END!
+
+CALL! "BOOTSTRAP"
